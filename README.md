@@ -1,4 +1,4 @@
-# lek-ai
+# customize-ai
 
 ![Next.js](https://img.shields.io/badge/Next.js-16.x-000000?style=flat&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -57,10 +57,4 @@ uv run python export_onnx.py
 
 This re-exports `best_gru_model.pth` to `frontend/public/best_gru_model.onnx` and fails unless the ONNX output matches PyTorch's (max logit diff < 1e-3, argmax equal across sequence lengths 16–411).
 
-## Credits
 
-The model is based on research conducted in 2025 at the Institute of Technology of Cambodia.
-
-**Team:** Pel Bunkhloem, Pho Rotha, Phoeurn Kimhor, Ty Kana, Va Seyha, Yin Sambat
-
-**Advisor:** Dr. Ngin Kimlong
